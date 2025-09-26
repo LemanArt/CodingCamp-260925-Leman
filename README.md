@@ -4,4 +4,4 @@ Company Profile Website dengan form contact (Name, Email, Phone, Message) dan Ja
 
 ## Preview
 
-![Preview Website](https://github.com/username/repo-name/blob/main/screenshot.png)
+![Preview Website](https://github.com/LemanArt/CodingCamp-260925-Leman/blob/main/Screenshot%202025-09-26%20231630.png)
